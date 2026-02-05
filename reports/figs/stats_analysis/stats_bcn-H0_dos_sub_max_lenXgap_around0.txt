@@ -1,0 +1,28 @@
+Band Gap Around $E_F$ (eV) vs Max H$_0$ Sublevel Bar (DOS, BCN)
+  Pearson r  = -0.314 (p = 2.96e-01)
+  Spearman ρ = -0.248 (p = 4.15e-01)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.099
+Model:                            OLS   Adj. R-squared:                  0.017
+Method:                 Least Squares   F-statistic:                     1.204
+Date:                Mon, 19 Jan 2026   Prob (F-statistic):              0.296
+Time:                        11:09:22   Log-Likelihood:                -5.3396
+No. Observations:                  13   AIC:                             14.68
+Df Residuals:                      11   BIC:                             15.81
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          1.1800      0.184      6.426      0.000       0.776       1.584
+x1            -0.0026      0.002     -1.097      0.296      -0.008       0.003
+==============================================================================
+Omnibus:                        0.853   Durbin-Watson:                   3.251
+Prob(Omnibus):                  0.653   Jarque-Bera (JB):                0.172
+Skew:                          -0.282   Prob(JB):                        0.918
+Kurtosis:                       3.001   Cond. No.                         128.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

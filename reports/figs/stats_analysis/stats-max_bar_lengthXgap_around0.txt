@@ -1,0 +1,28 @@
+Gap Around $E_F$ (eV) vs Max H$_0$ Bar Length (Eigenvalues)
+  Pearson r  = 0.935 (p = 2.06e-35)
+  Spearman ρ = 0.926 (p = 1.53e-33)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.874
+Model:                            OLS   Adj. R-squared:                  0.872
+Method:                 Least Squares   F-statistic:                     518.1
+Date:                Mon, 19 Jan 2026   Prob (F-statistic):           2.06e-35
+Time:                        10:41:58   Log-Likelihood:                 5.6463
+No. Observations:                  77   AIC:                            -7.293
+Df Residuals:                      75   BIC:                            -2.605
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -5.1929      0.291    -17.856      0.000      -5.772      -4.614
+x1             1.3965      0.061     22.762      0.000       1.274       1.519
+==============================================================================
+Omnibus:                       12.314   Durbin-Watson:                   0.144
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               12.989
+Skew:                           0.967   Prob(JB):                      0.00151
+Kurtosis:                       3.552   Cond. No.                         55.4
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
