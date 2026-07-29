@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Learning Phases & TDA — Computational Companion"
+version: "0.1.0"
+date-released: "2026-02-02"
+authors:
+  - family-names: "Celestino Rocha"
+    given-names: "Gabriel Wendell"
+  - family-names: "Viswanathan"
+    given-names: "Gandhimohan Madras"
+license: "MIT"
